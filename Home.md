@@ -1,1 +1,1 @@
-Welcome to the azure-policy-testing wiki!
+Welcome to the azure-policy-testing wiki!!
